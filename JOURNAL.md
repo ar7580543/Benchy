@@ -1,4 +1,4 @@
-# Working Hours Total (11.5)
+# Working Hours Total (13.5)
 
 ## 2026-11-29 - Sunday
 
@@ -61,7 +61,7 @@ Sheet 5 : <img width="687" height="582" alt="image" src="https://github.com/user
 
 ## 2026-12-4 - Friday
 
-### What I did : (Working Hours:  )
+### What I did : (Working Hours: 2 )
 
 in every sheet there was an error where instead of having the green X that's built into easyeda that signifies no connection i had created an NC
 net which would have created issues when working on the PCB so, I changed them to use the built in green X, and today was the day i made the GitHub
