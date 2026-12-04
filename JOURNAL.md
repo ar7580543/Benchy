@@ -120,6 +120,7 @@ PCB 3D :
 
 
 #### (this was done in another session) : (Working Hours: 3.5 )
+
 i designed the enclosure for the PCB, with a stand to separate it from the base of the enclosure with a height of 7.5mm and the enclosure
 itself has a thickness of 2mm and cutouts for each component, with the design of the PCB put in an assembly to make those cutouts it was annoying
 to create the step for the PCB from easyeda but i got there.
@@ -134,3 +135,15 @@ to create the step for the PCB from easyeda but i got there.
 
 
 <img width="1091" height="767" alt="image" src="https://github.com/user-attachments/assets/71acd39e-6341-442e-b477-9973cf3ee787" />
+
+
+(firmware session) : (Working Hours: 2 )
+
+Today I wrote the Arduino code for the XIAO ESP32-C3 so it can run the power supply. I began by listing all the pins from sheet 5
+I made sure BUCK_EN and PWR_SW_EN are set to LOW right when it starts up. That way the output stays off when the board turns on. Next I used the Adafruit
+MCP4725 library to drive the DAC. I added the resistor math from sheet 3. So turning the encoder changes the target voltage the right way
+even though a higher DAC voltage lowers the buck output. For the INA226, I wrote Wire.h read and write functions to get the live output voltage
+and current from the 10mΩ shunt. I also set up its alert register with an interrupt on D3. So if there is a short or the current goes over the limit,
+the ESP32 cuts power to both the buck and the MOSFET switch away. Last, I added the SH1106 OLED screen code to show the status, live
+voltage, live current and setpoints. The encoder button switches between changing the voltage or the current limit and the main button toggles
+the output on and off.
