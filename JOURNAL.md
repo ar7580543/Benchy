@@ -1,4 +1,4 @@
-# Working Hours Total (13.5)
+<img width="722" height="572" alt="image" src="https://github.com/user-attachments/assets/57d63088-055a-4ad2-8478-27243f5cb183" /># Working Hours Total (16.5)
 
 ## 2026-11-29 - Sunday
 
@@ -70,3 +70,12 @@ schematic and of course there will be changes when making the traces but this is
 
 PCB I1 : <img width="830" height="570" alt="image" src="https://github.com/user-attachments/assets/0db78b8c-e374-4316-b4ee-a4c6d2eceda4" />
 
+#### (this was done in another session) : (Working Hours: 4 )
+
+I connected every trace by first connecting first the power traces (1.5mm thickness) to make sure they don't have any vias then, i connected the 
+regular connections using vias only when needed and after connecting these regular lines (0.254mm thickness), I created the copper area for the GND
+connections, then all nests were checked in design manager and the copper area was changed accordingly to make all ground connections work.
+
+PCB I2 : <img width="678" height="510" alt="image" src="https://github.com/user-attachments/assets/a58350a2-6c84-4d06-bcad-e54665c9e56f" />
+PCB layer 2 : <img width="710" height="540" alt="image" src="https://github.com/user-attachments/assets/a5335fd2-b2f0-4483-9aa0-dc6779d172c0" />
+PCB 3D : <img width="968" height="627" alt="image" src="https://github.com/user-attachments/assets/fa56c2d0-64bd-4c40-8f65-c6953e4eebba" />
