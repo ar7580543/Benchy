@@ -20,8 +20,8 @@ internal high-side switch, then wired SW to one side of the 10uH inductor to ave
 inductor was connected to the 5V net along with two 22uF capacitors to GND to smooth out the remaining voltage ripple. Finally, I wired the FB
  pin with a voltage divider made of a 100k resistor to the 5V net and a 13.7k resistor to GND to set the output right around 4.95V.
 
-Sheet 1 :       
-Sheet 2 : 
+Sheet 1 : <img width="700" height="668" alt="image" src="https://github.com/user-attachments/assets/40947769-8dfc-4d23-855c-9c3b5b9461e4" />
+Sheet 2 : <img width="607" height="362" alt="image" src="https://github.com/user-attachments/assets/d2a3cf4e-5280-4dda-b8eb-020475f9dc20" />
 
 ## 2026-12-2 - Wednesday
 
@@ -38,7 +38,7 @@ off while the microcontroller boots. Finally I mounted the MCP4725 I2C DAC, powe
 and SCL pins of the MCP4725 to the shared I2C bus. I wired VOUT through a resistor into the TPS54302 FB node. I added a 100k resistor between the 
 FB node and VOUT_RAW and a 4.12k resistor to GND, so that the output voltage can be controlled digitally.
 
-Sheet 3 : 
+Sheet 3 : <img width="1142" height="631" alt="image" src="https://github.com/user-attachments/assets/5b73e9c9-fc68-4759-926a-d6989f75105d" />
 
 ## 2026-12-3 - Thursday
 
@@ -56,7 +56,17 @@ BUCK_EN, PWR_SW_EN and INA_ALERT to D1, D2 and D3. I wired the PEC11R rotary enc
 added the output toggle pushbutton on D8 with a 10k pull-up resistor to 3V3. Finally, I connected VOUT_OUT and GND to the negative 4mm banana 
 jack connectors.
 
-Sheet 4 : 
-Sheet 5 : 
+Sheet 4 : <img width="583" height="345" alt="image" src="https://github.com/user-attachments/assets/4ddda21c-a312-4eae-bd16-b1f8bcfbffa9" />
+Sheet 5 : <img width="687" height="582" alt="image" src="https://github.com/user-attachments/assets/cb6034e3-585c-40bb-ad48-5e24470cd4fe" />
 
-an error cn replaced by green x
+## 2026-12-4 - Friday
+
+### What I did : (Working Hours:  )
+
+in every sheet there was an error where instead of having the green X that's built into easyeda that signifies no connection i had created an NC
+net which would have created issues when working on the PCB so, I changed them to use the built in green X, and today was the day i made the GitHub
+repo so, the previous images are the latest. for to day i decided to create the layout of the board i placed each component according to the 
+schematic and of course there will be changes when making the traces but this is the general shape i want.
+
+PCB I1 : <img width="830" height="570" alt="image" src="https://github.com/user-attachments/assets/0db78b8c-e374-4316-b4ee-a4c6d2eceda4" />
+
