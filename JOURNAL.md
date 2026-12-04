@@ -1,4 +1,4 @@
-<img width="722" height="572" alt="image" src="https://github.com/user-attachments/assets/57d63088-055a-4ad2-8478-27243f5cb183" /># Working Hours Total (16.5)
+<img width="722" height="572" alt="image" src="https://github.com/user-attachments/assets/57d63088-055a-4ad2-8478-27243f5cb183" /># Working Hours Total (17.5)
 
 ## 2026-11-29 - Sunday
 
