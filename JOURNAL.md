@@ -1,4 +1,4 @@
-# Working Hours Total (17.5)
+# Working Hours Total (21)
 
 ## 2026-11-29 - Sunday
 
@@ -119,7 +119,7 @@ PCB 3D :
 <img width="968" height="627" alt="image" src="https://github.com/user-attachments/assets/fa56c2d0-64bd-4c40-8f65-c6953e4eebba" />
 
 
-#### (this was done in another session) : (Working Hours:  )
+#### (this was done in another session) : (Working Hours: 3.5 )
 i designed the enclosure for the PCB, with a stand to separate it from the base of the enclosure with a height of 7.5mm and the enclosure
 itself has a thickness of 2mm and cutouts for each component, with the design of the PCB put in an assembly to make those cutouts it was annoying
 to create the step for the PCB from easyeda but i got there.
