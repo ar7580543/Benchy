@@ -20,8 +20,17 @@ internal high-side switch, then wired SW to one side of the 10uH inductor to ave
 inductor was connected to the 5V net along with two 22uF capacitors to GND to smooth out the remaining voltage ripple. Finally, I wired the FB
  pin with a voltage divider made of a 100k resistor to the 5V net and a 13.7k resistor to GND to set the output right around 4.95V.
 
-Sheet 1 : <img width="700" height="668" alt="image" src="https://github.com/user-attachments/assets/40947769-8dfc-4d23-855c-9c3b5b9461e4" />
-Sheet 2 : <img width="607" height="362" alt="image" src="https://github.com/user-attachments/assets/d2a3cf4e-5280-4dda-b8eb-020475f9dc20" />
+Sheet 1 :
+
+
+<img width="700" height="668" alt="image" src="https://github.com/user-attachments/assets/40947769-8dfc-4d23-855c-9c3b5b9461e4" />
+
+
+Sheet 2 :
+
+
+<img width="607" height="362" alt="image" src="https://github.com/user-attachments/assets/d2a3cf4e-5280-4dda-b8eb-020475f9dc20" />
+
 
 ## 2026-12-2 - Wednesday
 
@@ -38,7 +47,10 @@ off while the microcontroller boots. Finally I mounted the MCP4725 I2C DAC, powe
 and SCL pins of the MCP4725 to the shared I2C bus. I wired VOUT through a resistor into the TPS54302 FB node. I added a 100k resistor between the 
 FB node and VOUT_RAW and a 4.12k resistor to GND, so that the output voltage can be controlled digitally.
 
-Sheet 3 : <img width="1142" height="631" alt="image" src="https://github.com/user-attachments/assets/5b73e9c9-fc68-4759-926a-d6989f75105d" />
+Sheet 3 :
+
+<img width="1142" height="631" alt="image" src="https://github.com/user-attachments/assets/5b73e9c9-fc68-4759-926a-d6989f75105d" />
+
 
 ## 2026-12-3 - Thursday
 
@@ -56,8 +68,17 @@ BUCK_EN, PWR_SW_EN and INA_ALERT to D1, D2 and D3. I wired the PEC11R rotary enc
 added the output toggle pushbutton on D8 with a 10k pull-up resistor to 3V3. Finally, I connected VOUT_OUT and GND to the negative 4mm banana 
 jack connectors.
 
-Sheet 4 : <img width="583" height="345" alt="image" src="https://github.com/user-attachments/assets/4ddda21c-a312-4eae-bd16-b1f8bcfbffa9" />
-Sheet 5 : <img width="687" height="582" alt="image" src="https://github.com/user-attachments/assets/cb6034e3-585c-40bb-ad48-5e24470cd4fe" />
+Sheet 4 :
+
+
+<img width="583" height="345" alt="image" src="https://github.com/user-attachments/assets/4ddda21c-a312-4eae-bd16-b1f8bcfbffa9" />
+
+
+Sheet 5 :
+
+
+<img width="687" height="582" alt="image" src="https://github.com/user-attachments/assets/cb6034e3-585c-40bb-ad48-5e24470cd4fe" />
+
 
 ## 2026-12-4 - Friday
 
@@ -68,7 +89,11 @@ net which would have created issues when working on the PCB so, I changed them t
 repo so, the previous images are the latest. for to day i decided to create the layout of the board i placed each component according to the 
 schematic and of course there will be changes when making the traces but this is the general shape i want.
 
-PCB I1 : <img width="830" height="570" alt="image" src="https://github.com/user-attachments/assets/0db78b8c-e374-4316-b4ee-a4c6d2eceda4" />
+PCB I1 : 
+
+
+<img width="830" height="570" alt="image" src="https://github.com/user-attachments/assets/0db78b8c-e374-4316-b4ee-a4c6d2eceda4" />
+
 
 #### (this was done in another session) : (Working Hours: 4 )
 
@@ -76,6 +101,36 @@ I connected every trace by first connecting first the power traces (1.5mm thickn
 regular connections using vias only when needed and after connecting these regular lines (0.254mm thickness), I created the copper area for the GND
 connections, then all nests were checked in design manager and the copper area was changed accordingly to make all ground connections work.
 
-PCB I2 : <img width="678" height="510" alt="image" src="https://github.com/user-attachments/assets/a58350a2-6c84-4d06-bcad-e54665c9e56f" />
-PCB layer 2 : <img width="710" height="540" alt="image" src="https://github.com/user-attachments/assets/a5335fd2-b2f0-4483-9aa0-dc6779d172c0" />
-PCB 3D : <img width="968" height="627" alt="image" src="https://github.com/user-attachments/assets/fa56c2d0-64bd-4c40-8f65-c6953e4eebba" />
+PCB I2 : 
+
+
+<img width="678" height="510" alt="image" src="https://github.com/user-attachments/assets/a58350a2-6c84-4d06-bcad-e54665c9e56f" />
+
+
+PCB layer 2 : 
+
+
+<img width="710" height="540" alt="image" src="https://github.com/user-attachments/assets/a5335fd2-b2f0-4483-9aa0-dc6779d172c0" />
+
+
+PCB 3D : 
+
+
+<img width="968" height="627" alt="image" src="https://github.com/user-attachments/assets/fa56c2d0-64bd-4c40-8f65-c6953e4eebba" />
+
+
+#### (this was done in another session) : (Working Hours:  )
+i designed the enclosure for the PCB, with a stand to separate it from the base of the enclosure with a height of 7.5mm and the enclosure
+itself has a thickness of 2mm and cutouts for each component, with the design of the PCB put in an assembly to make those cutouts it was annoying
+to create the step for the PCB from easyeda but i got there.
+
+3D Enclosure img1 : 
+
+
+<img width="1185" height="780" alt="image" src="https://github.com/user-attachments/assets/d3263d43-5d88-4de4-873f-787595ec4298" />
+
+
+3D Enclosure img2 : 
+
+
+<img width="1091" height="767" alt="image" src="https://github.com/user-attachments/assets/71acd39e-6341-442e-b477-9973cf3ee787" />
