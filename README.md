@@ -1,6 +1,6 @@
 #Usb-C Bench Power Supply
 
-I built a custom programmable DC bench power supply for Hack Club Fabricate. Programmable USB‑C Bench Power Supply uses a 20‑volt USB‑C PD charger as its source. I wanted a bench power supply for my own electronics projects, so I decided to use that charger. Programmable USB‑C Bench Power Supply can output a voltage that I can adjust digitally, up to 18 volts. It can supply up to three amperes.
+I built a custom programmable DC bench power supply for Hack Club Expedition. Programmable USB‑C Bench Power Supply uses a 20‑volt USB‑C PD charger as its source. I wanted a bench power supply for my own electronics projects, so I decided to use that charger. Programmable USB‑C Bench Power Supply can output a voltage that I can adjust digitally, up to 18 volts. It can supply up to three amperes.
 
 ##Features & Specs
 
